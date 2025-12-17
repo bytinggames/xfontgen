@@ -8,7 +8,7 @@ namespace XnaFontTextureGenerator.Services;
 
 public class CharHelper
 {
-    public const string Placeholder = "\u001f";
+    public const string Placeholder = "\u0000";
 
     public static GlyphKinds GetKind(string chr)
     {
